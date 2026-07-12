@@ -1,0 +1,14 @@
+pymupdf
+pytesseract
+pillow
+langchain-groq
+sentence-transformers
+qdrant-client
+langchain
+langgraph
+fastapi
+uvicorn
+pydantic
+psycopg2-binary
+python-dotenv
+jupyter

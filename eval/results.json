@@ -1,0 +1,57 @@
+[
+  {
+    "file": "data/raw/SROIE2019/train/img/X51005676538.jpg",
+    "status": "processed",
+    "field_results": {
+      "vendor_name": true,
+      "invoice_date": true,
+      "total_amount": true
+    },
+    "verifier_passed": true,
+    "all_fields_correct": true
+  },
+  {
+    "file": "data/raw/SROIE2019/train/img/X51005361900.jpg",
+    "status": "processed",
+    "field_results": {
+      "vendor_name": false,
+      "invoice_date": true,
+      "total_amount": true
+    },
+    "verifier_passed": false,
+    "all_fields_correct": false
+  },
+  {
+    "file": "data/raw/SROIE2019/train/img/X51006414392.jpg",
+    "status": "processed",
+    "field_results": {
+      "vendor_name": true,
+      "invoice_date": true,
+      "total_amount": true
+    },
+    "verifier_passed": true,
+    "all_fields_correct": true
+  },
+  {
+    "file": "data/raw/SROIE2019/train/img/X51006350763.jpg",
+    "status": "processed",
+    "field_results": {
+      "vendor_name": false,
+      "invoice_date": false,
+      "total_amount": false
+    },
+    "verifier_passed": false,
+    "all_fields_correct": false
+  },
+  {
+    "file": "data/raw/SROIE2019/train/img/X51006311767.jpg",
+    "status": "processed",
+    "field_results": {
+      "vendor_name": false,
+      "invoice_date": true,
+      "total_amount": true
+    },
+    "verifier_passed": false,
+    "all_fields_correct": false
+  }
+]

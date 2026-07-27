@@ -56,23 +56,6 @@ def save_invoice_embeddings(data:InvoiceData, postgres_id:int):
         ]
     )
 if __name__=="__main__":
-   data= InvoiceData.model_validate(
-        {
-  "vendor_name": "OJC MARKETING SDN BHD",
-  "invoice_number": "PEGIV-1030765",
-  "invoice_date": "15/01/2019",
-  "line_items": [
-    {
-      "description": "KINGS SAFETY SHOES KWD 805",
-      "quantity": 1,
-      "unit_price": 193.0,
-      "amount": 193.0
-    }
-  ],
-  "tax_amount": 0.0,
-  "total_amount": 193.0,
-  "confidence_notes": "Some fields were extracted from an alternate OCR pass, but the primary text was used for most fields."
-    }
-    )
-   save_invoice_embeddings(data=data,postgres_id=3)
+   init_collection()
+ 
    print("Qdrant collection initialised")

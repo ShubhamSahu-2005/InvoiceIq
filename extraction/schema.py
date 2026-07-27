@@ -2,7 +2,7 @@ from pydantic import BaseModel, Field
 from typing import List, Optional
 class LineItem(BaseModel):
     description:str
-    quantity:Optional[int]=None
+    quantity:Optional[float]=None
     unit_price:Optional[float]=None
     amount:Optional[float]=None
 
